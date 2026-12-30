@@ -100,7 +100,7 @@
     "update-sponsors": "tsx scripts/fetch-sponsors.mts"
   },
   "dependencies": {
-    "cheerio-select": "^2.1.0",
+    "cheerio-select": "github:cheeriojs/cheerio-select#b0b71dd8e86b81403e0e0b504ab5b7a2406a6f15",
     "dom-serializer": "^3.2.0",
     "domhandler": "^6.0.1",
     "domutils": "^4.1.2",
